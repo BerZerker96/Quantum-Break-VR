@@ -20,7 +20,7 @@
 
 | Step | What to do |
 | :---: | --- |
-| **1** | Open the game folder, the one with `QuantumBreak.exe`<br>Steam: `...\steamapps\common\QuantumBreak` |
+| **1** | Open the game folder, the one with `QuantumBreak.exe`<br>Steam: `...\steamapps\common\QuantumBreak\dx11` |
 | **2** | Copy **`dxgi.dll`** and **`qbvr_config.txt`** from the `mod` folder into it |
 | **3** | Start your VR software (SteamVR, Virtual Desktop, Meta, Pimax Play ...) |
 | **4** | Start the game as usual |
