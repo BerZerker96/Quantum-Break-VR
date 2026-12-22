@@ -1,5 +1,9 @@
 <div align="center">
 
+<img width="1344" height="756" alt="Gemini_Generated_Image_dc0dac17da885b2a" src="https://github.com/user-attachments/assets/dfdaf4c0-1577-4146-9033-7baa8d11ce6c" />
+
+
+
 # ⏱️ QUANTUM BREAK VR
 
 **Play Quantum Break on PC in VR, with any OpenXR headset**
@@ -91,11 +95,6 @@ You can change all of them in the panel's **Hotkeys** tab.
 | **Something else** | Search `QBVR\qbvr.log` for `SETUP`: it lists known problems on your PC |
 
 **🐞 Report a bug:** VR panel → **View** → **Make a report folder**, then zip that folder and send it.
-
-**📌 Good to know**
-- This is an alpha and has not been tested on every headset.
-- The Microsoft Store version (DirectX 12) is not supported.
-- Jack's body can be visible in first person.
 
 ---
 
