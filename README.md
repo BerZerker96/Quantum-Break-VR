@@ -103,7 +103,6 @@ You can change all of them in the panel's **Hotkeys** tab.
 | | Who | For |
 | :---: | --- | --- |
 | 🧱 | **mark-mon** | The VR framework (XrBridge, vrkit) and GOTGVR, which this mod is built on |
-| 🎥 | **Heebo** | Quantum Break camera table, used as a guide |
 | 🧭 | **Quantum Break 6DOF** head tracking mod | Used as a guide |
 | 🌫️ | **3DMigoto** motion blur / depth of field disabler | Used as a guide |
 | 🧰 | **Dear ImGui**, **MinHook**, **OpenXR SDK**, **NVIDIA NVAPI** | Open-source libraries and headers |
