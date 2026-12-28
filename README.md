@@ -8,7 +8,6 @@
 
 ![version](https://img.shields.io/badge/version-0.9.4--alpha-FCC400) ![game](https://img.shields.io/badge/DirectX-11-1a1d22) ![xr](https://img.shields.io/badge/OpenXR-any%20headset-657D82)
 
-[Install](#-install) • [Features](#-features) • [Controls](#-controls) • [Help](#-help) • [Credits](#-credits)
 ⚠️tested on latest steam dx11 version⚠️
 
 
